@@ -41,4 +41,5 @@ public class Compass extends AppCompatActivity implements SensorEventListener{
         compassimg.setRotation(-degree);}
     @Override
     public void onAccuracyChanged(Sensor sensor, int accuracy) {    }
+    // second commit
 }
